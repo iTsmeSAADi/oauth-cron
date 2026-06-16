@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 2499,
+    "inStock": true,
+    "tags": ["wireless", "accessories", "computer"],
+    "id": "1"
+  },
+  {
+    "title": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 8999,
+    "inStock": true,
+    "tags": ["keyboard", "mechanical", "gaming"],
+    "id": "2"
+  },
+  {
+    "title": "USB-C Charger 65W",
+    "category": "Accessories",
+    "price": 3299,
+    "inStock": false,
+    "tags": ["charger", "usb-c", "fast-charging"],
+    "id": "3"
+  },
+  {
+    "title": "Noise Cancelling Headphones",
+    "category": "Audio",
+    "price": 17999,
+    "inStock": true,
+    "tags": ["headphones", "noise-cancelling", "wireless"],
+    "id": "4"
+  },
+  {
+    "title": "Laptop Stand",
+    "category": "Office",
+    "price": 2199,
+    "inStock": true,
+    "tags": ["ergonomic", "office", "laptop"],
+    "id": "5"
+  },
+  {
+    "title": "Smart LED Bulb",
+    "category": "Home",
+    "price": 1599,
+    "inStock": true,
+    "tags": ["smart-home", "lighting", "wifi"],
+    "id": "6"
+  },
+  {
+    "title": "External SSD 1TB",
+    "category": "Storage",
+    "price": 22499,
+    "inStock": false,
+    "tags": ["ssd", "storage", "portable"],
+    "id": "7"
+  },
+  {
+    "title": "Bluetooth Speaker",
+    "category": "Audio",
+    "price": 6499,
+    "inStock": true,
+    "tags": ["speaker", "bluetooth", "portable"],
+    "id": "8"
+  },
+  {
+    "title": "Webcam 1080p",
+    "category": "Electronics",
+    "price": 5599,
+    "inStock": true,
+    "tags": ["webcam", "video", "streaming"],
+    "id": "9"
+  },
+  {
+    "title": "Power Bank 20000mAh",
+    "category": "Accessories",
+    "price": 4999,
+    "inStock": true,
+    "tags": ["powerbank", "portable", "fast-charging"],
+    "id": "10"
+  },
+  {
+    "title": "Laptop 4K",
+    "category": "Electronics",
+    "price": 13700,
+    "inStock": true,
+    "tags": ["laptop", "gaming", "editing"],
+    "id": "11"
+  },
+  {
+    "title": "Laptop 4K",
+    "category": "Electronics",
+    "price": 13700,
+    "inStock": true,
+    "tags": ["laptop", "gaming", "editing"],
+    "id": "11"
+  },
+  {
+    "title": "Laptop 4K",
+    "category": "Electronics",
+    "price": 13700,
+    "inStock": true,
+    "tags": ["laptop", "gaming", "editing"],
+    "id": "11"
+  }
+]
